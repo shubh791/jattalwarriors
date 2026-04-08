@@ -1,7 +1,14 @@
 {
   "permissions": {
     "allow": [
-      "Bash(npx create-next-app@latest . --js --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-turbopack)"
+      "Bash(npx create-next-app@latest . --js --tailwind --eslint --app --no-src-dir --import-alias \"@/*\" --no-turbopack)",
+      "Bash(npm install:*)",
+      "Bash(npx prisma:*)",
+      "Bash(node prisma/seed.js)",
+      "Bash(npx tsx:*)",
+      "Bash(timeout 15 node server.js)",
+      "Bash(rm:*)",
+      "Bash(npx next:*)"
     ]
   }
 }
